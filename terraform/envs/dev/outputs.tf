@@ -39,3 +39,8 @@ output "lb_id" {
   description = "OCID of the load balancer"
   value       = module.fleet.lb_id
 }
+
+output "compartment_id" {
+  description = "OCID of the gateway-lab compartment"
+  value       = var.compartment_id
+}
